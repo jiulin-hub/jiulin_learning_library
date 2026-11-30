@@ -1,9 +1,9 @@
 {
     "schemaVersion":  1,
     "product":  "Work_LT_PLATF",
-    "version":  "1.1.0.0",
+    "version":  "1.1.1.0",
     "file":  "Work_LT_PLATF.exe",
-    "sha256":  "81092ab3645420980a06ff3544575a02327e393edc2c7022da50f0484a1b039d",
-    "size":  949760,
-    "publishedAt":  "2026-11-30T12:24:40.7805084Z"
+    "sha256":  "b017e569037199222d360e02147fef94661a493d2a665a709ca307eea718ff8a",
+    "size":  951296,
+    "publishedAt":  "2026-11-30T12:32:17.3559521Z"
 }
